@@ -1,0 +1,171 @@
+.dashboard {
+    min-height: 100vh;
+    background: #f5f7fa;
+  }
+  
+  .dashboard-header {
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  
+  .dashboard-header div {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  
+  .logout-btn {
+    width: auto;
+    padding: 8px 20px;
+    background: #ff4757;
+  }
+  
+  .tabs {
+    display: flex;
+    background: white;
+    padding: 0 40px;
+    gap: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .tabs button {
+    width: auto;
+    padding: 15px 30px;
+    background: transparent;
+    color: #666;
+    border-radius: 0;
+    border-bottom: 3px solid transparent;
+    font-weight: 500;
+  }
+  
+  .tabs button.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+    background: transparent;
+  }
+  
+  .tabs button:hover {
+    background: #f5f7fa;
+    transform: none;
+  }
+  
+  .tab-content {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .message {
+    padding: 15px;
+    background: #d4edda;
+    color: #155724;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+  
+  .form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .form input,
+  .form select {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  
+  .form button {
+    width: auto;
+    align-self: flex-start;
+    padding: 12px 30px;
+  }
+  
+  .list {
+    display: grid;
+    gap: 15px;
+  }
+  
+  .list-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .list-item strong {
+    color: #333;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  .list-item p {
+    color: #666;
+    margin: 4px 0;
+  }
+  
+  .list-item > div:last-child {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .delete-btn {
+    width: auto;
+    padding: 8px 20px;
+    background: #ff4757;
+  }
+  
+  .view-btn {
+    width: auto;
+    padding: 8px 20px;
+    background: #5352ed;
+  }
+  
+  .teacher-management {
+    margin-top: 40px;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+  }
+  
+  .stats {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .stats h3 {
+    color: #667eea;
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .score {
+    color: #667eea;
+    font-weight: bold;
+    font-size: 18px;
+  }
+  
+  h2 {
+    color: #333;
+    margin-bottom: 20px;
+  }
